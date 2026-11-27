@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Heric! 👋
 
-<!--
-**heric-kalk/heric-kalk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science student at **UFRPE (Federal Rural University of Pernambuco)**.
 
-Here are some ideas to get you started:
+I'm interested in **Software Development**, programming, and **Cybersecurity**. I enjoy learning new technologies and building projects to improve my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technologies & Tools
+
+**Languages**
+- Java
+- Python
+- JavaScript
+
+**Frameworks & Development**
+- Spring Boot
+- Spring Framework
+- JavaFX
+- REST APIs
+
+**Databases**
+- SQL
+- MySQL
+
+**Tools**
+- Git & GitHub
+- Maven
+- VS Code
+- IntelliJ IDEA
+
+### 🚀 Featured Projects
+
+- [MobiCidade](https://github.com/heric-kalk/MobiCidade) — A Java-based shared mobility management system.
+
+### 🌱 Areas of Interest
+
+- Software Development
+- Software Engineering
+- Cybersecurity
+- Back-end Technologies
+
+---
+
+⭐ Thanks for visiting my profile!
