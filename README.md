@@ -1,4 +1,4 @@
-# Hi, I'm Heric! 👋
+# Hi, I'm Heric!
 
 💻 Computer Science student at **UFRPE (Federal University of Pernambuco)**.
 
