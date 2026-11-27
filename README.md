@@ -1,15 +1,14 @@
 # Hi, I'm Heric! 👋
 
-💻 Computer Science student at **UFRPE (Federal Rural University of Pernambuco)**.
+💻 Computer Science student at **UFRPE (Federal University of Pernambuco)**.
 
-I'm interested in **Software Development**, programming, and **Cybersecurity**. I enjoy learning new technologies and building projects to improve my skills.
+I'm interested in **Software Development**, programming, and a little **Cybersecurity**. I enjoy learning new technologies and building projects to improve my skills.
 
 ### 🛠️ Technologies & Tools
 
 **Languages**
 - Java
 - Python
-- JavaScript
 
 **Frameworks & Development**
 - Spring Boot
@@ -27,10 +26,6 @@ I'm interested in **Software Development**, programming, and **Cybersecurity**. 
 - VS Code
 - IntelliJ IDEA
 
-### 🚀 Featured Projects
-
-- [MobiCidade](https://github.com/heric-kalk/MobiCidade) — A Java-based shared mobility management system.
-
 ### 🌱 Areas of Interest
 
 - Software Development
@@ -40,4 +35,6 @@ I'm interested in **Software Development**, programming, and **Cybersecurity**. 
 
 ---
 
-⭐ Thanks for visiting my profile!
+> "I never give up. I never go back on my word. That's my ninja way!"
+>
+> — Naruto Uzumaki, *Naruto Shippuden* 🍥
